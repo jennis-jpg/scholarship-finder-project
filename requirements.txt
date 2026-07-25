@@ -6,3 +6,4 @@ langgraph==0.2.34
 langchain-groq==0.1.9
 groq
 python-multipart==0.0.9
+gunicorn
