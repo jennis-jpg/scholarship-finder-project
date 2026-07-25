@@ -33,7 +33,7 @@ from langgraph.graph import StateGraph, END
 # ---------------------------------------------------------------------
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-CSV_PATH = os.path.join(BASE_DIR, "data", "Scholarship.csv")
+CSV_PATH = os.path.join(BASE_DIR, "Scholarship.csv")
 
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 
