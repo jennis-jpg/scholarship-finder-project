@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ScholarSync - Scholarship Finder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="ledger-line"></div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="eyebrow">Smart Scholarship Matching</span>
+      <h1>ScholarSync</h1>
+      <p class="tagline">ScholarSync uses AI to discover personalized scholarship opportunities for every student.</p>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <section class="form-panel" id="form-panel">
+      <div class="panel-heading">
+        <span class="stub-number">FORM No. 01</span>
+        <h2>Student Record</h2>
+      </div>
+
+      <form id="scholarship-form">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Anu Kumar" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="course">Course</label>
+            <input type="text" id="course" name="course" placeholder="e.g. Engineering, B.Com" required />
+          </div>
+          <div class="field">
+            <label for="year">Year of study</label>
+            <select id="year" name="year" required>
+              <option value="" disabled selected>Select year</option>
+              <option value="1">1st year</option>
+              <option value="2">2nd year</option>
+              <option value="3">3rd year</option>
+              <option value="4">4th year</option>
+              <option value="any">Other / Any</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="percentage">Percentage / CGPA (%)</label>
+            <input type="number" id="percentage" name="percentage" step="0.01" min="0" max="100" placeholder="e.g. 82.5" required />
+          </div>
+          <div class="field">
+            <label for="income">Annual family income (&#8377;)</label>
+            <input type="number" id="income" name="income" min="0" placeholder="e.g. 300000" required />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" placeholder="e.g. Karnataka" required />
+          </div>
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Select category</option>
+              <option value="general">General</option>
+              <option value="obc">OBC</option>
+              <option value="sc">SC</option>
+              <option value="st">ST</option>
+              <option value="minority">Minority</option>
+              <option value="any">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender" required>
+            <option value="" disabled selected>Select gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <button type="submit" id="submit-btn">
+          <span class="btn-label">Find my scholarships</span>
+          <span class="btn-arrow">&rarr;</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="results-panel" id="results-panel">
+      <div class="panel-heading">
+        <span class="stub-number">RESULTS</span>
+        <h2>Recommendations</h2>
+      </div>
+
+      <div id="results-empty" class="empty-state">
+        <p>Your matched scholarships will be entered here once the record above is submitted.</p>
+      </div>
+
+      <div id="results-loading" class="loading-state hidden">
+        <div class="spinner"></div>
+        <p>Analyzing your profile and finding matching scholarships. . .</p>
+      </div>
+
+      <div id="results-error" class="error-state hidden"></div>
+
+      <div id="results-output" class="results-output hidden"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>AI-powered scholarship recommendations</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
