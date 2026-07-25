@@ -1,4 +1,4 @@
-# ScholarPath AI — Scholarship Recommendation Agent
+# ScholarSync AI — Scholarship Recommendation Agent
 
 A full-stack AI-powered scholarship recommendation web app built using **LangGraph, FastAPI, Groq LLM, and a scholarship dataset**.
 
