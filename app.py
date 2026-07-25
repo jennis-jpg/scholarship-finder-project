@@ -59,4 +59,8 @@ def recommend(payload: StudentRequest):
 # run from a single process during local development:
 #   http://localhost:8000/  -> frontend
 #   http://localhost:8000/api/recommend -> backend API
-app.mount("/", StaticFiles(directory="../frontend", html=True), name="frontend")
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+app.mount("/", StaticFiles(directory=BASE_DIR, html=True), name="frontend")
